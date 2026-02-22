@@ -1,0 +1,61 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-addstudentform-component-to-include-input-fields-for-class-and-branch-with-proper-validation",
+      "featureTitle": "Update the AddStudentForm component to include input fields for 'class' and 'branch' with proper validation",
+      "files": [
+        "frontend/src/components/AddStudentForm.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-studentlist-component-to-display-class-and-branch-information-for-each-student-in-the-table",
+      "featureTitle": "Update the StudentList component to display class and branch information for each student in the table",
+      "files": [
+        "frontend/src/components/StudentList.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-dashboard-section-or-header-branding-that-prominently-displays-bhagat-university-as-the-institution-name",
+      "featureTitle": "Add a dashboard section or header branding that prominently displays 'Bhagat University' as the institution name",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

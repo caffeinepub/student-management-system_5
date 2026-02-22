@@ -1,0 +1,89 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-22T13:24:26.659Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 5,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Update the AddStudentForm component to include input fields for 'class' and 'branch' with proper validation",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/AddStudentForm.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/AddStudentForm.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Update the StudentList component to display class and branch information for each student in the table",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/StudentList.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/StudentList.tsx"
+        ]
+      },
+      {
+        "id": "REQ-12",
+        "summary": "Add a dashboard section or header branding that prominently displays 'Bhagat University' as the institution name",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ],
+        "matchedFiles": [
+          "frontend/src/App.tsx",
+          "frontend/index.html"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Add 'class' field to the student data model in the backend to store the student's class information",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Add 'branch' field to the student data model in the backend to store the student's branch/department information",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "backend/migration.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/index.html",
+    "frontend/public/assets/generated/bhagat-university-logo.dim_200x200.png",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/AddStudentForm.tsx",
+    "frontend/src/components/StudentList.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

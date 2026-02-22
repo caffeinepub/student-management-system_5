@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component with tabbed navigation, updated header displaying Bhagat University logo and branding, and footer with university attribution.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including adding students with class and branch parameters, fetching student data, recording attendance, and retrieving attendance records.",
+  "frontend/src/components/AddStudentForm.tsx": "Form component for adding new students with validation, now includes class and branch input fields, stores roll numbers in localStorage, and shows success/error toasts.",
+  "frontend/src/components/StudentList.tsx": "Displays all registered students in a table format with six columns including class and branch, fetches each student individually using roll numbers stored in localStorage.",
+  "frontend/src/components/AttendanceTracker.tsx": "Attendance management interface with daily attendance marking and historical records display for all students.",
+  "frontend/src/index.css": "Global styles with warm earth-tone OKLCH color system for both light and dark modes, featuring terracotta, brown, and sandy tones for an academic aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom warm earth-tone color palette, Inter font family, and enhanced shadow utilities for professional appearance.",
+  "frontend/index.html": "HTML entry point with updated title \"Bhagat University Portal\" for consistent branding across the application."
+}

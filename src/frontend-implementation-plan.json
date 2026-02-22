@@ -1,0 +1,66 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add class and branch fields to student records with Bhagat University dashboard",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Update AddStudentForm to include class and branch input fields with validation",
+      "acceptanceCriteria": [
+        "Form includes a labeled input field for class",
+        "Form includes a labeled input field for branch",
+        "Both fields are required before submission",
+        "Form data is sent to backend including class and branch values"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AddStudentForm.tsx",
+          "operation": "modify",
+          "description": "Add 'class' and 'branch' state variables to form state. Add two new Input fields with labels 'Class' and 'Branch' after the existing personalDetails field. Mark both as required. Update form validation to check that both fields are not empty. Update the addStudentMutation.mutateAsync call to pass the class and branch values as the 5th and 6th parameters matching the backend interface signature: addStudent(name, mobileNumber, rollNumber, personalDetails, studentClass, branch). Reset class and branch fields on successful submission."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Update the useAddStudent mutation to accept studentClass and branch parameters. Modify the actor.addStudent call to pass all six parameters in the correct order: name, mobileNumber, rollNumber, personalDetails, studentClass, branch, matching the backend interface."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Update StudentList to display class and branch columns in the student table",
+      "acceptanceCriteria": [
+        "Student list table includes a 'Class' column showing each student's class",
+        "Student list table includes a 'Branch' column showing each student's branch",
+        "Class and branch data is fetched and displayed correctly for all students"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/StudentList.tsx",
+          "operation": "modify",
+          "description": "Add two new table header cells in the TableHeader row: 'Class' and 'Branch' after the 'Personal Details' column. In the TableBody section, add corresponding TableCell elements that display student.studentClass and student.branch values for each student row. Ensure the data is fetched correctly from the backend using the existing useStudent hook which should now return Student objects with studentClass and branch fields."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Add Bhagat University branding to dashboard header with university logo",
+      "acceptanceCriteria": [
+        "Dashboard or header displays 'Bhagat University' as the institution name",
+        "University branding is visible on all main pages",
+        "Design integrates cohesively with the existing warm earth-toned academic theme"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the header section to display 'Bhagat University' as the main heading. Add an img element that references the generated university logo at frontend/public/assets/generated/bhagat-university-logo.dim_200x200.png. Position the logo and university name prominently in the header using flexbox or grid layout. Apply styling that integrates with the existing warm earth-toned theme defined in the CSS variables. Ensure the branding is visible across all tabs (Students, Add New, Attendance)."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the document title from 'Student Management System' to 'Bhagat University Portal' to reflect the university branding consistently across the application."
+        }
+      ]
+    }
+  ]
+}

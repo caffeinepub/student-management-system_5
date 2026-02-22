@@ -1,0 +1,119 @@
+{
+  "kind": "build_request",
+  "title": "Add class and branch fields to student records with Bhagat University dashboard",
+  "projectName": "Bhagat University Portal",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Add 'class' field to the student data model in the backend to store the student's class information",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "class"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Student record type includes a 'class' field of type Text",
+        "The addStudent function accepts class as a parameter",
+        "Class information is persisted when a new student is added"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Add 'branch' field to the student data model in the backend to store the student's branch/department information",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "branch"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Student record type includes a 'branch' field of type Text",
+        "The addStudent function accepts branch as a parameter",
+        "Branch information is persisted when a new student is added"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Update the AddStudentForm component to include input fields for 'class' and 'branch' with proper validation",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "class",
+          "branch"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes a labeled input field for class",
+        "Form includes a labeled input field for branch",
+        "Both fields are required before submission",
+        "Form data is sent to backend including class and branch values"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Update the StudentList component to display class and branch information for each student in the table",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "class",
+          "branch"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Student list table includes a 'Class' column showing each student's class",
+        "Student list table includes a 'Branch' column showing each student's branch",
+        "Class and branch data is fetched and displayed correctly for all students"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Add a dashboard section or header branding that prominently displays 'Bhagat University' as the institution name",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "dash bhagat unirvasity"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard or header displays 'Bhagat University' as the institution name",
+        "University branding is visible on all main pages",
+        "Design integrates cohesively with the existing warm earth-toned academic theme"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain single-actor backend architecture with all logic in backend/main.mo",
+    "Preserve existing authentication and Internet Identity integration",
+    "Keep existing warm earth-toned visual theme and typography",
+    "Do not modify immutable frontend paths (useInternetIdentity, useActor, main.tsx, components/ui)"
+  ],
+  "nonGoals": [
+    "Changing the backend from Motoko to other languages",
+    "Implementing external database integrations",
+    "Adding real-time WebSocket features",
+    "Modifying existing attendance tracking functionality"
+  ],
+  "imageRequirements": {
+    "required": [
+      "University emblem or logo for Bhagat University in academic style with warm colors (bhagat-university-logo.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}

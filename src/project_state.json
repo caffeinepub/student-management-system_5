@@ -1,0 +1,154 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Student management system to track student attendance, mobile numbers, roll numbers, and personal details",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- University emblem or logo for Bhagat University in academic style with warm colors (bhagat-university-logo.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-frontend-form-to-input-and-submit-new-student-information-including-name-mobile-number-roll-number-and-personal-details",
+      "title": "Create a frontend form to input and submit new student information including name, mobile number, roll number, and personal details",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-interface-to-view-the-list-of-all-registered-students-with-their-details",
+      "title": "Create a frontend interface to view the list of all registered students with their details",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-frontend-interface-to-mark-and-view-student-attendance",
+      "title": "Create a frontend interface to mark and view student attendance",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-cohesive-visual-theme-with-a-professional-academic-aesthetic-using-warm-earth-tones-and-clean-typography-suitable-for-an-educational-management-system",
+      "title": "Design a cohesive visual theme with a professional, academic aesthetic using warm earth tones and clean typography suitable for an educational management system",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-addstudentform-component-to-include-input-fields-for-class-and-branch-with-proper-validation",
+      "title": "Update the AddStudentForm component to include input fields for 'class' and 'branch' with proper validation",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-studentlist-component-to-display-class-and-branch-information-for-each-student-in-the-table",
+      "title": "Update the StudentList component to display class and branch information for each student in the table",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-dashboard-section-or-header-branding-that-prominently-displays-bhagat-university-as-the-institution-name",
+      "title": "Add a dashboard section or header branding that prominently displays 'Bhagat University' as the institution name",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add student attendance tracking",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Store student mobile numbers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Store student roll numbers",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Store student personal details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create a backend data model to store student records with fields for name, mobile number, roll number, and personal details",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement backend functions to add new student records with all required information",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement backend function to track and store student attendance records",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Add class field to student records",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Add branch field to student records",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add dashboard for Bhagat University branding/context",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-11",
+      "summary": "Add 'class' field to the student data model in the backend to store the student's class information",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Add 'branch' field to the student data model in the backend to store the student's branch/department information",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Student Management System",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
